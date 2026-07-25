@@ -1,0 +1,10 @@
+# Forest Fire Containment Simulation - Requirements
+# Python 3.8+
+
+# Core dependencies
+numpy>=1.20.0
+matplotlib>=3.4.0
+
+# Optional dependencies for advanced features
+# imageio>=2.9.0  # For animation creation
+# pillow>=8.0.0   # For image handling
